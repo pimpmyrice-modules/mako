@@ -5,5 +5,5 @@
 ## Set up
 
 ```bash
-pimp clone module pimp://mako
+pimp clone module mako
 ```
