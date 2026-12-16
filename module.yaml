@@ -1,10 +1,11 @@
 # yaml-language-server: $schema=../../.json_schemas/module.json
 
 os:
-  - linux
+-   linux
 
-run:
-  - action: file
-    target: "{{config_dir}}/mako/config"
-  - action: shell
-    command: makoctl reload
+on_events:
+    theme_apply:
+    -   action: file
+        target: '{{CONFIG_DIR}}/mako/config'
+    -   action: shell
+        command: makoctl reload
